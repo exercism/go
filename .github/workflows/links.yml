@@ -7,4 +7,7 @@ on:
 
 jobs:
   call-gha-workflow:
+    if: github.repository_owner == 'exercism' # Stops this job from running on forks
+    permissions:
+      issues: write
     uses: exercism/github-actions/.github/workflows/link-checker.yml@main
