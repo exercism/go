@@ -12,7 +12,7 @@
 
 - Use function `ParseCard` to determined the value for each card.
 - Compute the player score by adding up the values of the two player cards
-- You can use a big [`switch` statement][switch_statement] on the player score (maybe with nested `if`-statements on the dealer-score in some cases).
+- You can use a big [`switch` statement][switch_statement] on the player score.
 - Alternatively, you could distinguish separate player score categories (say "small hands" with a score less than 12, "medium hands" with a score in the range 12..20 and "large hands" with a score greater than 20) and write separate functions for all (or some) of these categories.
 
 [switch_statement]: https://golang.org/ref/spec#Switch_statements
